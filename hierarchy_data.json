@@ -1,0 +1,66 @@
+{
+  "name": "Global Sales",
+  "children": [
+    {
+      "name": "Electronics",
+      "children": [
+        {
+          "name": "Computers",
+          "children": [
+            { "name": "Laptops", "value": 50000 },
+            { "name": "Desktops", "value": 30000 },
+            { "name": "Tablets", "value": 20000 }
+          ]
+        },
+        {
+          "name": "Phones",
+          "children": [
+            { "name": "Smartphones", "value": 80000 },
+            { "name": "Accessories", "value": 15000 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clothing",
+      "children": [
+        {
+          "name": "Men",
+          "children": [
+            { "name": "Shirts", "value": 12000 },
+            { "name": "Pants", "value": 15000 },
+            { "name": "Shoes", "value": 10000 }
+          ]
+        },
+        {
+          "name": "Women",
+          "children": [
+            { "name": "Dresses", "value": 25000 },
+            { "name": "Tops", "value": 18000 },
+            { "name": "Shoes", "value": 22000 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Home & Garden",
+      "children": [
+        {
+          "name": "Furniture",
+          "children": [
+            { "name": "Chairs", "value": 5000 },
+            { "name": "Tables", "value": 8000 },
+            { "name": "Sofas", "value": 12000 }
+          ]
+        },
+        {
+          "name": "Decor",
+          "children": [
+            { "name": "Lighting", "value": 4000 },
+            { "name": "Frames", "value": 1000 }
+          ]
+        }
+      ]
+    }
+  ]
+}

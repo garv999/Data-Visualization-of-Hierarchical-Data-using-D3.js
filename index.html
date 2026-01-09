@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hierarchical Sales Data Visualization</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Sales Data Sunburst</h1>
+        <p>Click on an arc to zoom in. Click the center to zoom out.</p>
+        <div class="controls">
+            <button id="randomizeBtn">Randomize Data</button>
+            <button id="resetBtn">Reset Data</button>
+        </div>
+        <div id="chart"></div>
+        <div id="tooltip" class="tooltip" style="opacity: 0;"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
