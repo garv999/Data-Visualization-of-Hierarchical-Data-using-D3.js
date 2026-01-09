@@ -31,11 +31,6 @@ If you have Python installed, open your terminal/command prompt, navigate to thi
 python -m http.server 8000
 ```
 
-**For Python 2:**
-```bash
-python -m SimpleHTTPServer 8000
-```
-
 Then, open your web browser and go to: `http://localhost:8000`
 
 ### Option 2: Using VS Code Live Server
